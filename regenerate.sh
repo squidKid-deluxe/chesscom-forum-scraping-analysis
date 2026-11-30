@@ -47,10 +47,8 @@ run_chart forum_activity.py american-team-of-chess.json american_team_of_chess_a
 # Two people post from a second account on the 25k thread. Fold each pair into
 # one name so the pies and the activity lines count them once.
 ALIASES_25K=(
-    --alias yvyvyvyvyvyvyvyvyvybybubU=ubub
-    --alias Ububybyvyvyvyvyvyvyvyvy=ubub
-    --alias OfficiaIBlogger=reef
-    --alias ReefRhino26=reef
+    --alias yvyvyvyvyvyvyvyvyvybybubU=Ububy-fr
+    --alias Blogger=Reefier
 )
 
 # --- forum comment charts (from scrape_forum_comments.py JSON) --------------
